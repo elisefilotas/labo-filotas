@@ -1,0 +1,41 @@
+<script>
+// Bilinguisme : n'affiche que les onglets de la langue de la page
+// et fait pointer le bouton de langue vers la page équivalente.
+(function () {
+  // Correspondance des pages françaises (racine) et anglaises (dossier en/)
+  var paires = {
+    "index.html": "index.html",
+    "recherche_resilience.html": "research_resilience.html",
+    "recherche_perturbations.html": "research_disturbances.html",
+    "recherche_biodiversite.html": "research_biodiversity.html",
+    "equipe.html": "team.html",
+    "publications.html": "publications.html",
+    "enseignement.html": "teaching.html",
+    "coordonnees.html": "contact.html"
+  };
+  var enVersFr = {};
+  Object.keys(paires).forEach(function (fr) { enVersFr[paires[fr]] = fr; });
+
+  var estAnglais = function (url) { return /\/en\//.test(new URL(url, location.href).pathname); };
+  var pageEn = estAnglais(location.href);
+  var fichier = location.pathname.split("/").pop() || "index.html";
+
+  // Onglets et titre
+  // (pour un menu déroulant, on regarde la langue de son premier lien)
+  document.querySelectorAll("#quarto-header .navbar-nav.me-auto > li").forEach(function (li) {
+    var a = li.querySelector("a.dropdown-item") || li.querySelector("a.nav-link");
+    if (a && estAnglais(a.href) !== pageEn) li.style.display = "none";
+  });
+  var titre = document.querySelector("#quarto-header a.navbar-brand");
+  if (titre) titre.href = new URL(pageEn ? "en/index.html" : "index.html", titre.href).href;
+
+  // Bouton de langue
+  document.querySelectorAll("#quarto-header .navbar-nav.ms-auto a.nav-link").forEach(function (a) {
+    var versEn = estAnglais(a.href);
+    if (versEn === pageEn) { a.closest("li").style.display = "none"; return; }
+    var cible = versEn ? (paires[fichier] || "index.html") : (enVersFr[fichier] || "index.html");
+    a.href = new URL(cible, a.href).href;
+  });
+  document.documentElement.classList.add("langue-prete");
+})();
+</script>

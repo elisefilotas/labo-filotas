@@ -1,0 +1,20 @@
+---
+title: "Enseignement"
+---
+
+La [TÉLUQ](https://www.teluq.ca/) est spécialisée en enseignement à distance et ses cours sont offerts en ligne. Je donne présentement les cours suivants :
+
+- **[SCI 1031 : Visualisation et analyse de données spatiales sous R](https://sci1031.github.io/sci1031-v2/)**
+- **[SCI 1018 : Statistiques avec R](https://sci1018.github.io/sci1018/)**
+
+Pour plus d'information, écrivez-moi!
+
+<!-- Cette phrase ne s'affiche pas sur la page. -->
+
+<!-- 
+
+- **[ENV 6008 : Modélisation et outils d'aide à la décision en environnement](http://env6008.teluq.ca/)**
+- **[ENV 4016 : Aménagement du territoire et environnement](http://env4016.teluq.ca/)**
+
+
+-->

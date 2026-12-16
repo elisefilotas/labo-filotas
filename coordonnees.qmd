@@ -1,0 +1,45 @@
+---
+title: "Contact"
+---
+
+::: contact-entete
+![](images/elise-filotas.jpg){fig-alt="Photo d'Élise Filotas"}
+
+<div>
+**Élise Filotas, Ph.D.**\
+Professeure\
+Département Science et Technologie\
+Université TÉLUQ\
+
+elise.filotas@teluq.ca
+
+[![](images/logos/linkedin.svg){.logo-linkedin fig-alt="Profil LinkedIn d'Élise Filotas"}](https://www.linkedin.com/in/%C3%A9lise-filotas-7592b93ba)
+
+</div>
+:::
+
+
+
+
+
+::: contact-adresse
+![](images/logos/teluq.png){fig-alt="Logo de l'Université TÉLUQ"}
+
+<div>
+**Adresse**\
+5800, rue Saint-Denis, bureau 1105\
+Montréal (Québec) H2S 3L5\
+Canada
+</div>
+:::
+
+::: affiliations
+Affiliée aux :
+
+[![](images/logos/logo_cef_francais_nb_250x190.gif){.logo-cef fig-alt="Centre d'étude de la forêt"}](https://www.cef-cfr.ca/)
+[![](images/logos/qcbs_logo_v2.png){.logo-csbq fig-alt="Centre de la science de la biodiversité du Québec"}](https://qcbs.ca/fr/)
+:::
+
+---
+
+*Les personnes intéressées par des études aux cycles supérieurs ou un stage postdoctoral sont invitées à m'écrire par courriel, en expliquant leurs motivations et en joignant leur CV.*

@@ -1,0 +1,16 @@
+---
+title: "Publications"
+---
+
+<!-- References live in the _pubs/ folder and are shared with the French page. -->
+
+::: publications
+## Articles
+
+{{< include ../_pubs/articles.md >}}
+
+## Book chapters
+
+{{< include ../_pubs/chapitres.md >}}
+
+:::

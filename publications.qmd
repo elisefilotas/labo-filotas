@@ -1,0 +1,17 @@
+---
+title: "Publications"
+---
+
+<!-- Les références sont dans le dossier _pubs/ : elles servent aux pages française ET anglaise.
+     Elles sont produites à partir de publications.bib (voir LISEZMOI.md). -->
+
+::: publications
+## Articles
+
+{{< include _pubs/articles.md >}}
+
+## Chapitres de livres
+
+{{< include _pubs/chapitres.md >}}
+
+:::

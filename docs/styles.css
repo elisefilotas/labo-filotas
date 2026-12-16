@@ -1,0 +1,209 @@
+/* ---- Police et couleurs ---- */
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap");
+body {
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+}
+a {
+  color: #2f6b4a;             /* vert forêt */
+}
+a:hover {
+  color: #1d4530;
+}
+#quarto-header .navbar .nav-link:hover,
+#quarto-header .navbar .nav-link.active {
+  color: #a9d8b8 !important;
+}
+
+/* ---- Bandeau (page d'accueil seulement) ---- */
+img.bandeau-accueil, .bandeau-accueil img {
+  width: 100%;
+  height: auto;
+  margin: 0.5rem 0 1.5rem;
+}
+
+/* ---- Photos et figures à côté du texte ---- */
+.photo-droite {
+  float: right;
+  width: 200px;
+  margin: 0 0 1rem 1.5rem;
+}
+.figure-gauche {
+  float: left;
+  width: 200px;
+  margin: 0.3rem 1.5rem 1rem 0;
+}
+.figure-theme {               /* figures des pages de recherche */
+  position: relative;
+  float: right;
+  width: 45%;                 /* taille de la figure par rapport au texte */
+  margin: 0.4rem 0 0.5rem 2rem;
+}
+.figure-theme > p {
+  margin: 0;
+}
+.figure-theme img {
+  display: block;
+  width: 100%;
+}
+/* Légende : s'ouvre et se ferme en cliquant sur le « i », en haut à droite de l'image */
+.legende {
+  margin: 0;
+}
+.legende summary {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid #222;
+  border-radius: 50%;
+  background: #fff;
+  color: #222;
+  font: italic 700 17px/25px Georgia, serif;
+  text-align: center;
+  list-style: none;           /* retire le petit triangle */
+  cursor: pointer;
+}
+.legende summary::-webkit-details-marker {
+  display: none;
+}
+.legende summary:hover {
+  background: #a9d8b8;
+}
+.legende[open] summary {
+  font-size: 0;               /* le « i » devient un « × » */
+}
+.legende[open] summary::after {
+  content: "×";
+  font: 400 22px/25px sans-serif;
+}
+.legende p {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0.6rem 48px 0.7rem 0.8rem;
+  min-height: 44px;
+  background: rgba(34, 34, 34, 0.88);
+  color: #fff;
+  font-size: 0.85rem;         /* taille de la légende */
+  font-style: italic;
+  line-height: 1.4;
+}
+#publications {               /* section Publications des pages de recherche */
+  clear: both;                /* la liste commence toujours sous la figure */
+  padding-top: 2rem;          /* espace entre le texte et Publications */
+  font-size: 0.85rem;         /* taille des références */
+  line-height: 1.45;
+}
+#publications h2 {
+  font-size: 1.2rem;          /* taille du sous-titre Publications */
+}
+#publications .publications p {
+  margin-bottom: 0.6rem;
+}
+.bloc {
+  overflow: hidden;           /* garde la figure à l'intérieur de sa section */
+  padding: 1rem 0;
+  border-bottom: 1px solid #e3e3e3;
+}
+
+/* ---- Membres de l'équipe ---- */
+.membre {
+  overflow: hidden;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e3e3e3;
+}
+.membre img {
+  float: left;
+  width: 140px;
+  margin-right: 1.25rem;
+  border-radius: 4px;
+}
+
+/* Noms de l'équipe : tous en noir et en gras; ceux qui mènent à une page web deviennent verts au survol */
+.equipe main strong > a {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+.equipe main strong > a:hover {
+  color: #2f6b4a;
+  text-decoration: underline;
+}
+
+/* ---- Publications : un peu d'air entre les références ---- */
+.publications p {
+  margin-bottom: 0.9rem;
+}
+
+/* ---- Téléphones ---- */
+@media (max-width: 576px) {
+  .photo-droite, .figure-gauche { float: none; display: block; margin: 0 auto 1rem; }
+  .figure-theme { float: none; display: block; width: 100%; margin: 0 0 1.25rem; }
+  .membre img { width: 100px; }
+}
+
+/* ---- Logos d'affiliation (page Contact) ---- */
+.affiliations {
+  margin: 1.5rem 0;
+}
+.affiliations p:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+.affiliations img.logo-cef {
+  height: 72px;
+  width: auto;
+}
+.affiliations img.logo-csbq {
+  height: 64px;
+  width: auto;
+}
+@media (max-width: 576px) {   /* téléphones : garde les proportions des logos */
+  .affiliations p:last-child { gap: 20px; }
+  .affiliations img.logo-csbq { height: auto; }
+}
+
+/* ---- Contact : photo à gauche du nom ---- */
+.contact-entete {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 1.5rem;
+}
+.contact-entete img {
+  width: 180px;
+  flex-shrink: 0;
+  border-radius: 4px;
+}
+.contact-entete p {
+  margin: 0;
+}
+.contact-entete p + p {
+  margin-top: 0.6rem;
+}
+.contact-entete img.logo-linkedin {
+  display: block;
+  width: 32px;                /* taille du logo LinkedIn */
+  border-radius: 0;
+}
+
+/* ---- Contact : logo TÉLUQ à gauche de l'adresse ---- */
+.contact-adresse {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 1rem;
+}
+.contact-adresse img {
+  width: 180px;
+  flex-shrink: 0;
+}
+.contact-adresse p {
+  margin: 0;
+}

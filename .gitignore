@@ -1,0 +1,13 @@
+.quarto/
+.Rproj.user/
+.Rhistory
+
+/.quarto/
+
+**/*.quarto_ipynb
+
+# Fichiers de travail, gardés sur l'ordinateur mais pas publiés
+_to_delete/
+_ancien-texte-recherche.md
+plan-transition-site-web*
+images/logos/logo_QCBS.pdf

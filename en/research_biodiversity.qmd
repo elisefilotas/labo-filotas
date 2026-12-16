@@ -1,0 +1,33 @@
+---
+title: "Biodiversity Across Scales"
+---
+
+::: figure-theme
+![](../images/recherche/theme3-echantillonnage.svg){fig-alt="Simulated landscape of forest (green) and another cover type (pale yellow), where coloured dots represent individuals of different species and nested black frames represent sampling areas of increasing size"}
+
+<details class="legende">
+<summary aria-label="Figure caption">i</summary>
+
+Using point patterns to assess how measures of diversity and productivity vary with spatial scale in a multifunctional landscape.
+
+</details>
+:::
+
+Space shapes the dynamics of species communities and the way these communities support ecosystem functioning. The lab studies these scale effects by drawing on metacommunity theory and on spatial measurements of biodiversity and ecosystem functions in landscapes transformed by human activities.
+
+- **Metacommunity dynamics.**
+  How do species interactions, differences in dispersal ability and landscape heterogeneity influence the productivity and stability of metacommunities?
+
+- **Biodiversity and ecosystem functioning across scales.**
+  How does landscape fragmentation change the rate at which biodiversity accumulates with spatial scale, and its effect on ecosystem functioning?
+
+- **Multi-scale biodiversity indicators.**
+  How can information on biodiversity be aggregated from one scale to another, and how can we build indicators of change that inform decision-making and are consistent with different disclosure frameworks?
+
+## Publications
+
+<!-- List taken from publications.bib; the _pubs/ file is shared with the French page. -->
+
+::: publications
+{{< include ../_pubs/recherche_biodiversite.md >}}
+:::

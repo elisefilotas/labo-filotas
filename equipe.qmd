@@ -1,0 +1,82 @@
+---
+title: "Équipe"
+body-classes: equipe
+---
+
+
+
+## Membres
+
+::: membre
+![](images/equipe/rindra.jpg){fig-alt="Rindra Ranaivomanana"}
+
+**[Rindra Ranaivomanana](https://www.cef-cfr.ca/pmwiki.php?n=Membres.RindraFanomezanaRanaivomanana?userlang=fr)**\
+Candidate au doctorat en sciences de l'environnement à l'UQAM (2022 - )\
+Codirection avec Mathieu Bouchard (U. Laval) et Dan Kneeshaw (UQAM) \
+Projet : Optimisation des activités de suppression de la tordeuse des bourgeons de l'épinette.
+:::
+
+::: membre
+![](images/equipe/rowena.jpg){fig-alt="Rowena Ligalig"}
+
+**[Rowena Ligalig](https://www.cef-cfr.ca/pmwiki.php?n=Membres.RowenaJapitanaLigalig)**\
+Candidate au doctorat en sciences de l'environnement à l'UQAM (2022 - )\
+Codirection avec Dominic Cyr (ECCC) et Christian Messier (UQO) \
+Projet : Dynamique du carbone dans la forêt boréale mixte.
+:::
+
+
+
+## Anciens membres
+
+**Pierce McNie**, Ph.D. Sciences de l'environnement 2024, UQAM\
+Codirection avec Daniel Kneeshaw (UQAM)\
+Thèse : Une analyse au niveau du paysage des facteurs affectant les épidémies actuelles et futures de la tordeuse des bourgeons de l'épinette *Choristoneura fumiferana*.
+
+**[Clément Hardy](https://github.com/Klemet)**, Ph.D. Biologie 2024, UQAM \
+Codirection avec Christian Messier (UQAM/UQO)\
+Thèse : Chemins, coupes et plantations : une exploration des stratégies d'aménagement forestier à l'échelle du paysage.
+
+**[Quim Canelles Trabal](https://amezteguilab.wordpress.com/quim-canelles/)**, chercheur postdoctoral à la TÉLUQ (2022 - 2023)\
+Codirection avec Mathieu Bouchard (U. Laval)\
+Projet : Nouvelles approches d'aménagement pour réduire les effets des épidémies de tordeuse des bourgeons de l'épinette dans les forêts du Québec dans le contexte des changements climatiques.
+
+**Caroline Gagné**, Ph.D. Biologie 2022, UQAM\
+Direction avec Christian Messier (UQAM/UQO) et Frederick Doyon (UQO)\
+Thèse : Analyse spatiotemporelle d'un territoire agroforestier : quand les conditions paysagères du passé et du présent s'unissent pour influencer les communautés forestières.
+
+**[Núria Aquilué Junyent](https://www.ctfc.cat/fr/personal24_det.php?id=60)**, chercheuse postdoctorale, TÉLUQ et UQAM (2020 - 2022)\
+Codirection avec Mathieu Bouchard (MFFP et U. Laval)\
+Projet : Modélisation de l'impact à long terme du feu et des épidémies de tordeuse des bourgeons de l'épinette sur les forêts du Québec dans le contexte des changements climatiques.
+
+**[Siddhartha Khare](https://www.linkedin.com/in/siddhartha-khare-503a4429/)**, chercheur postdoctoral, Université McGill (2020 - 2021)\
+Codirection avec Andrew Gonzalez (McGill)\
+Projet : Impact de l'humain sur la mise à l'échelle de la relation biodiversité-fonctionnement des écosystèmes.
+
+**David Laginha Pinto Correia**, Ph.D. Sciences forestières 2018, U. Laval\
+Direction avec Frédéric Raulier (U. Laval) et Mathieu Bouchard (Direction de la recherche forestière, MFFP)\
+Thèse : Potentiel d'utilisation de la diversité fonctionnelle des arbres dans l'aménagement durable des forêts tempérées nordiques et boréales.
+
+**Paul Mayrand**, M. Sc. Biologie 2017, U. Montréal\
+Direction avec Patrick James (U. Montréal)\
+Mémoire : Influence de la capacité de dispersion, du temps et de la force de sélection sur l'identification de gènes adaptatifs durant une expansion de territoire.
+
+**[Rebecca Tittler](https://www.linkedin.com/in/rebecca-tittler-3424096a/)**, chercheuse postdoctorale (2015 - 2016)\
+Direction avec Christian Messier (UQAM/UQO)\
+Projets : Aménagement de la forêt pour plusieurs services écologiques; effets de la coupe partielle sur les services écologiques à l'échelle du paysage.
+
+**Sophie Carpentier**, M. Sc. Biologie 2015, UQAM\
+Direction avec Christian Messier (UQAM/UQO) et Tanya Handa (UQAM)\
+Mémoire : Services écologiques et aménagement forestier : vers une nouvelle approche en boisé privé du sud du Québec.
+
+## Stagiaires de premier cycle
+
+- **Jessyca Guénette**, biologie, U. Montréal (2019-2020)
+- **Karine Boulay**, sciences de l'environnement, TÉLUQ (2018-2019)
+- **Benjamin Leduc**, génie aérospatial, Polytechnique (2018)
+- **Olivier Vincent**, génie électrique, Polytechnique (2017)
+- **Anie Paré-Rivard**, écologie, U. Sherbrooke (2017)
+- **Evan Chmilar**, mathématiques-physique, Université McGill (2016)
+- **Thomas Davignon**, mathématiques-physique, U. Montréal (2013 et 2015)
+- **Roger-Michaël Deschênes**, mathématiques, U. Montréal (2015)
+- **Jasmin Kroese**, Agricultural and Environmental Sciences, Université McGill (2014)

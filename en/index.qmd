@@ -1,0 +1,17 @@
+---
+pagetitle: "Filotas Lab"
+---
+
+![](../images/bandeau-accueil.jpg){.bandeau-accueil fig-alt="Drawing of a conifer forest"}
+
+The Filotas Lab brings together quantitative ecologists who apply concepts and models from complex systems science to the study of forest ecosystems. Questions of scale are at the heart of our work. We take a holistic view of the forest, whose dynamics and resilience emerge from interactions between its diverse components and the ecological and human processes that operate within and beyond the forest, across multiple spatial and temporal scales.
+
+Our research asks:
+
+- How can forests be managed to maintain multiple ecosystem services and increase their resilience to global change?
+
+- How do natural disturbances, such as insect outbreaks and wildfires, unfold across landscapes and interact with management and climate?
+
+- How does space shape species communities, and how does the relationship between the resulting biodiversity and community functioning change from one scale to another?
+
+To answer these questions, the lab develops theoretical and applied tools: statistical models, spatially explicit dynamic models, and spatial networks. These tools allow us to address both fundamental questions in ecology and practical management questions, in collaboration with government and industry partners.

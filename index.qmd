@@ -1,0 +1,17 @@
+---
+pagetitle: "Labo Filotas"
+---
+
+![](images/bandeau-accueil.jpg){.bandeau-accueil fig-alt="Dessin d'une forêt de conifères"}
+
+Le labo Filotas réunit des écologistes quantitatifs qui appliquent les concepts et les modèles de la science des systèmes complexes à l'étude des écosystèmes forestiers. Les questions d'échelle sont au cœur de nos travaux. Nous adoptons une vision holistique de la forêt, dont la dynamique et la résilience émergent des interactions entre ses composantes, dans toute leur diversité, et les processus écologiques et humains qui opèrent en forêt et au-delà, et cela à plusieurs échelles spatiales et temporelles.
+
+Nous cherchons à comprendre :
+
+- Comment aménager la forêt pour maintenir plusieurs services écosystémiques et accroître leur résilience face aux changements globaux?
+
+- Comment les perturbations naturelles, comme les épidémies d'insectes et les feux de forêt, se déploient dans les paysages et interagissent avec l'aménagement et le climat?
+
+- Comment l'espace façonne les communautés d'espèces et comment la relation entre la biodiversité qui en résulte et le fonctionnement de la communauté change d'une échelle à l'autre?
+
+Pour y répondre, le labo développe des outils théoriques et appliqués : modèles statistiques, modèles dynamiques spatialement explicites, et réseaux spatiaux. Ces outils permettent d'aborder à la fois des questions fondamentales d'écologie et des questions concrètes d'aménagement, en collaboration avec des partenaires gouvernementaux et industriels.

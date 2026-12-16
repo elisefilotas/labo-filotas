@@ -1,0 +1,33 @@
+---
+title: "Dynamique spatiale des perturbations naturelles"
+---
+
+::: figure-theme
+![](images/recherche/theme2-paysage.svg){fig-alt="Carte en pixels d'un paysage forestier de part et d'autre d'un large cours d'eau, avec des classes de couleur allant du vert au jaune, au corail et au magenta"}
+
+<details class="legende">
+<summary aria-label="Légende de la figure">i</summary>
+
+Utilisation d'algorithmes d'apprentissage machine pour estimer la probabilité de mortalité des peuplements due à la tordeuse des bourgeons de l'épinette en fonction de variables du paysage.
+
+</details>
+:::
+
+Les épidémies d'insectes et les feux de forêt modifient le paysage autant qu'ils sont conditionnés par celui-ci. La récolte et les changements climatiques interfèrent avec ces interactions ascendantes et descendantes. En combinant modèles statistiques, apprentissage automatique et modèles dynamiques du paysage, le labo quantifie ces rétroactions pour en comprendre les mécanismes, prévoir leur évolution et en atténuer les effets.
+
+- **Paysage et épidémies d'insectes.**
+  Comment l'hétérogénéité du couvert forestier et sa fragmentation modifient-elles la dynamique de la tordeuse des bourgeons de l'épinette et le contrôle exercé par ses hôtes et ses ennemis naturels?
+
+- **Perturbations et changements climatiques.**
+  Comment le climat déplace-t-il la vulnérabilité des forêts aux épidémies et aux feux, et quelles en sont les conséquences pour l'approvisionnement en bois et le bilan de carbone?
+
+- **Aide à la décision.**
+  Comment la récolte, la plantation d'essences non-hôtes et les interventions de protection peuvent-elles atténuer les épidémies et limiter les pertes de services écosystémiques?
+
+## Publications
+
+<!-- Liste tirée de publications.bib, dans le même format que la page Publications. -->
+
+::: publications
+{{< include _pubs/recherche_perturbations.md >}}
+:::

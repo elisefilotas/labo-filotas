@@ -1,0 +1,78 @@
+---
+title: "Team"
+body-classes: equipe
+---
+
+## Members
+
+::: membre
+![](../images/equipe/rindra.jpg){fig-alt="Rindra Ranaivomanana"}
+
+**[Rindra Ranaivomanana](https://www.cef-cfr.ca/pmwiki.php?n=Membres.RindraFanomezanaRanaivomanana?userlang=fr)**\
+PhD candidate in Environmental Sciences at UQAM (2022 - )\
+Co-supervised with Mathieu Bouchard (U. Laval) and Dan Kneeshaw (UQAM)\
+Project: Optimizing spruce budworm suppression activities.
+:::
+
+::: membre
+![](../images/equipe/rowena.jpg){fig-alt="Rowena Ligalig"}
+
+**[Rowena Ligalig](https://www.cef-cfr.ca/pmwiki.php?n=Membres.RowenaJapitanaLigalig)**\
+PhD candidate in Environmental Sciences at UQAM (2022 - )\
+Co-supervised with Dominic Cyr (ECCC)\
+Project: Carbon dynamics in boreal mixedwood forests.
+:::
+
+## Former team members
+
+**Pierce McNie**, PhD Environmental Sciences 2024, UQAM\
+Co-supervised with Daniel Kneeshaw (UQAM)\
+Thesis: A landscape level analysis of factors affecting current and future outbreaks of the spruce budworm *Choristoneura fumiferana*.
+
+**[Clément Hardy](https://github.com/Klemet)**, PhD Biology 2024, UQAM\
+Co-supervised with Christian Messier (UQAM/UQO)\
+Thesis: Roads, cuts and plantations: an exploration of forest management strategies at the landscape scale.
+
+**[Quim Canelles Trabal](https://amezteguilab.wordpress.com/quim-canelles/)**, postdoctoral researcher at TÉLUQ (2022 - 2023)\
+Co-supervised with Mathieu Bouchard (U. Laval)\
+Project: Novel management approaches to reduce the effects of spruce budworm epidemics across Quebec's forests in the context of climate change.
+
+**Caroline Gagné**, PhD Biology 2022, UQAM\
+Supervised with Christian Messier (UQAM/UQO) and Frederick Doyon (UQO)\
+Thesis: Spatiotemporal analysis of an agroforested landscape: when past and present landscape conditions combine to influence forest communities.
+
+**[Núria Aquilué Junyent](https://www.ctfc.cat/fr/personal24_det.php?id=60)**, postdoctoral researcher at TÉLUQ and UQAM (2020 - 2022)\
+Co-supervised with Mathieu Bouchard (MFFP and U. Laval)\
+Project: Modelling the long-term impact of fire and spruce budworm epidemics across Quebec's forests in the context of climate change.
+
+**[Siddhartha Khare](https://www.linkedin.com/in/siddhartha-khare-503a4429/)**, postdoctoral researcher at McGill University (2020 - 2021)\
+Co-supervised with Andrew Gonzalez (McGill)\
+Project: Impact of humans on the scaling of the biodiversity-ecosystem functioning relationship.
+
+**David Laginha Pinto Correia**, PhD Forest Sciences 2018, U. Laval\
+Supervised with Frédéric Raulier (U. Laval) and Mathieu Bouchard (Direction de la recherche forestière, MFFP)\
+Thesis: Potential of using tree functional diversity for the sustainable management of northern temperate and boreal forests.
+
+**Paul Mayrand**, MSc Biology 2017, U. Montréal\
+Supervised with Patrick James (U. Montréal)\
+Thesis: Influence of dispersal capacity, time and selection force on the identification of adaptive genes during a range expansion.
+
+**[Rebecca Tittler](https://www.linkedin.com/in/rebecca-tittler-3424096a/)**, postdoctoral researcher (2015 - 2016)\
+Supervised with Christian Messier (UQAM/UQO)\
+Projects: Forest management for multiple ecological services; landscape-scale impacts of partial cutting on ecological services.
+
+**Sophie Carpentier**, MSc Biology 2015, UQAM\
+Supervised with Christian Messier (UQAM/UQO) and Tanya Handa (UQAM)\
+Thesis: Ecological services and forest management: towards a new approach for private woodlots in southern Quebec.
+
+## Undergraduate assistants
+
+- **Jessyca Guénette**, Biology, U. Montréal (2019-2020)
+- **Karine Boulay**, Environmental Sciences, TÉLUQ (2018-2019)
+- **Benjamin Leduc**, Aerospace Engineering, Polytechnique (2018)
+- **Olivier Vincent**, Electrical Engineering, Polytechnique (2017)
+- **Anie Paré-Rivard**, Ecology, U. Sherbrooke (2017)
+- **Evan Chmilar**, Math-Physics, McGill University (2016)
+- **Thomas Davignon**, Math-Physics, U. Montréal (2013 and 2015)
+- **Roger-Michaël Deschênes**, Mathematics, U. Montréal (2015)
+- **Jasmin Kroese**, Agricultural and Environmental Sciences, McGill University (2014)

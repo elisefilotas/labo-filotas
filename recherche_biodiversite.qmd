@@ -1,0 +1,33 @@
+---
+title: "Biodiversité à travers les échelles"
+---
+
+::: figure-theme
+![](images/recherche/theme3-echantillonnage.svg){fig-alt="Paysage simulé de forêt (vert) et d'un autre type de couvert (jaune pâle), où des points de couleur représentent des individus de différentes espèces et des cadres noirs emboîtés, des secteurs d'échantillonnage de tailles croissantes"}
+
+<details class="legende">
+<summary aria-label="Légende de la figure">i</summary>
+
+Utilisation de patrons de points pour évaluer comment les mesures de diversité et de productivité varient en fonction de l'échelle spatiale dans un paysage multifonctionnel.
+
+</details>
+:::
+
+La dimension spatiale façonne la dynamique des communautés d'espèces et la façon dont celles-ci soutiennent le fonctionnement des écosystèmes. Le labo étudie ces effets d'échelle en s'appuyant sur la théorie des métacommunautés et sur des mesures spatiales de biodiversité et de fonctions dans des paysages transformés par les activités humaines. 
+
+- **Dynamique des métacommunautés.**
+  Comment les interactions entre espèces, leurs différences de capacité de dispersion et l'hétérogénéité du paysage influencent-elles la productivité et la stabilité des métacommunautés?
+
+- **Biodiversité et fonctionnement à travers les échelles.**
+  Comment la fragmentation du paysage modifie-t-elle le rythme avec lequel la biodiversité s'accumule selon l'échelle spatiale, et son effet sur le fonctionnement des écosystèmes?
+
+- **Indicateurs de biodiversité multi-échelles.**
+  Comment agréger l'information sur la biodiversité d'une échelle à l'autre, et construire des indicateurs de changement qui soient utiles à la prise de décision et cohérents avec différents cadres de divulgation?
+
+## Publications
+
+<!-- Liste tirée de publications.bib, dans le même format que la page Publications. -->
+
+::: publications
+{{< include _pubs/recherche_biodiversite.md >}}
+:::

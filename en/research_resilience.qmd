@@ -1,0 +1,30 @@
+---
+title: "Managing Forests for Resilience and Multiple Services"
+---
+
+::: figure-theme
+![](../images/recherche/theme1-reseau-spatial-inverse-fond-jaune.svg){fig-alt="Map of a fragmented forest landscape overlaid with a spatial network: nodes of various sizes and colours connected by links"}
+
+<details class="legende">
+<summary aria-label="Figure caption">i</summary>
+
+Using a spatial network in a fragmented forest landscape to identify forest patches for reforestation based on their centrality and functional response diversity.
+
+</details>
+:::
+
+The intensity, speed and uncertainty of global changes threaten the resilience of forests and of the ecosystem services they support. Using spatially explicit forest landscape models, the lab designs and tests new ways of managing forests that reconcile multiple services while strengthening forest resilience.
+
+- **Forests as complex adaptive systems.**
+  Can management based on the functional diversity and connectivity of forest stands make landscapes more resilient to a range of disturbances?
+
+- **Trade-offs among ecosystem services.**
+  How do different management strategies (even-aged, uneven-aged, TRIAD zoning) influence trade-offs between timber production, carbon storage and wildlife habitat, from the stand to the landscape scale?
+
+## Publications
+
+<!-- List taken from publications.bib; the _pubs/ file is shared with the French page. -->
+
+::: publications
+{{< include ../_pubs/recherche_resilience.md >}}
+:::

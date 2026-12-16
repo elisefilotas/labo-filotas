@@ -1,0 +1,79 @@
+# Configuration du site Élise Filotas
+# Pour prévisualiser : onglet « Build » de RStudio > « Render Website »
+# ou, dans le Terminal : quarto preview
+
+project:
+  type: website
+  output-dir: docs          # GitHub Pages publiera ce dossier
+  render:
+    - "*.qmd"               # LISEZMOI.md n'est pas une page du site
+  resources:
+    # Au moment de changer le DNS : renommer CNAME-en-attente.txt en CNAME (Quarto le copie alors dans docs/)
+    - .nojekyll
+
+lang: fr                    # langue par défaut (les pages du dossier en/ sont en anglais)
+
+website:
+  title: "Labo Filotas"
+  site-url: https://elisefilotas.ca
+  favicon: images/logo-ef.png
+  page-navigation: false
+  navbar:
+    background: "#222222"   # noir du bandeau
+    foreground: "#ffffff"
+    title: "Labo Filotas"
+    href: index.qmd         # remplacé par la bonne langue automatiquement
+    left:
+      # --- Onglets en français ---
+      - href: index.qmd
+        text: Accueil
+      - text: Recherche
+        menu:
+          - href: recherche_resilience.qmd
+            text: "Aménagement résilient et multiservice de la forêt"
+          - href: recherche_perturbations.qmd
+            text: "Dynamique spatiale des perturbations naturelles"
+          - href: recherche_biodiversite.qmd
+            text: "Biodiversité à travers les échelles"
+      - href: equipe.qmd
+        text: Équipe
+      - href: publications.qmd
+        text: Publications
+      - href: enseignement.qmd
+        text: Enseignement
+      - href: coordonnees.qmd
+        text: Contact
+      # --- Tabs in English ---
+      - href: en/index.qmd
+        text: About
+      - text: Research
+        menu:
+          - href: en/research_resilience.qmd
+            text: "Managing Forests for Resilience and Multiple Services"
+          - href: en/research_disturbances.qmd
+            text: "Spatial Dynamics of Natural Disturbances"
+          - href: en/research_biodiversity.qmd
+            text: "Biodiversity Across Scales"
+      - href: en/team.qmd
+        text: Team
+      - href: en/publications.qmd
+        text: Publications
+      - href: en/teaching.qmd
+        text: Teaching
+      - href: en/contact.qmd
+        text: Contact
+    right:
+      # Bouton de langue : mène à la même page dans l'autre langue
+      - href: en/index.qmd
+        text: English
+      - href: index.qmd
+        text: Français
+  page-footer:
+    center: "© Élise Filotas, Université TÉLUQ"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    include-after-body: _langue.html

@@ -1,0 +1,30 @@
+---
+title: "Aménagement résilient et multiservice de la forêt"
+---
+
+::: figure-theme
+![](images/recherche/theme1-reseau-spatial-inverse-fond-jaune.svg){fig-alt="Carte d'un territoire forestier fragmenté sur laquelle est superposé un réseau spatial : des nœuds de tailles et de couleurs variées reliés par des liens"}
+
+<details class="legende">
+<summary aria-label="Légende de la figure">i</summary>
+
+Utilisation d'un réseau spatial dans un paysage forestier fragmenté pour identifier les parcelles de forêt à reboiser en fonction de leur centralité et de leur diversité de réponse fonctionnelle.
+
+</details>
+:::
+
+L'intensité, la rapidité et l'incertitude des changements globaux compromettent la résilience de la forêt et des services écosystémiques qu'elle soutient. À l'aide de modèles de paysages forestiers spatialement explicites, le labo conçoit et met à l'épreuve de nouvelles façons d'aménager la forêt qui concilient plusieurs services tout en renforçant sa résilience.
+
+- **La forêt comme système complexe adaptatif.**
+  Un aménagement fondé sur la diversité fonctionnelle et la connectivité des peuplements peut-il rendre les paysages plus résilients face à une gamme de perturbations?
+
+- **Compromis entre services écosystémiques.**
+  Comment différentes stratégies d'aménagement (équien, inéquien, zonage TRIADE) influencent-elles les compromis entre production de bois, stockage de carbone et habitat de la faune, de l'échelle du peuplement à celle du paysage?
+
+## Publications
+
+<!-- Liste tirée de publications.bib, dans le même format que la page Publications. -->
+
+::: publications
+{{< include _pubs/recherche_resilience.md >}}
+:::

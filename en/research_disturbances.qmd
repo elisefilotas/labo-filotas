@@ -1,0 +1,33 @@
+---
+title: "Spatial Dynamics of Natural Disturbances"
+---
+
+::: figure-theme
+![](../images/recherche/theme2-paysage.svg){fig-alt="Pixel map of a forest landscape on either side of a wide waterway, with colour classes ranging from green to yellow, coral and magenta"}
+
+<details class="legende">
+<summary aria-label="Figure caption">i</summary>
+
+Using machine learning algorithms to estimate the probability of stand mortality caused by the spruce budworm as a function of landscape variables.
+
+</details>
+:::
+
+Insect outbreaks and wildfires alter the landscape as much as they are shaped by it. Harvesting and climate change interfere with these bottom-up and top-down interactions. By combining statistical models, machine learning and dynamic landscape models, the lab quantifies these feedbacks to understand their mechanisms, predict how they will evolve and mitigate their effects.
+
+- **Landscapes and insect outbreaks.**
+  How do the heterogeneity and fragmentation of forest cover alter the dynamics of the spruce budworm and the control exerted by its hosts and natural enemies?
+
+- **Disturbances and climate change.**
+  How does climate shift the vulnerability of forests to outbreaks and fires, and what are the consequences for wood supply and the carbon balance?
+
+- **Decision support.**
+  How can harvesting, planting non-host species and forest protection measures mitigate outbreaks and limit losses of ecosystem services?
+
+## Publications
+
+<!-- List taken from publications.bib; the _pubs/ file is shared with the French page. -->
+
+::: publications
+{{< include ../_pubs/recherche_perturbations.md >}}
+:::
