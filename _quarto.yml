@@ -8,7 +8,7 @@ project:
   render:
     - "*.qmd"               # LISEZMOI.md n'est pas une page du site
   resources:
-    # Au moment de changer le DNS : renommer CNAME-en-attente.txt en CNAME (Quarto le copie alors dans docs/)
+    - CNAME                 # nom de domaine elisefilotas.ca
     - .nojekyll
 
 lang: fr                    # langue par défaut (les pages du dossier en/ sont en anglais)
