@@ -16,7 +16,7 @@ lang: fr                    # langue par défaut (les pages du dossier en/ sont 
 website:
   title: "Labo Filotas"
   site-url: https://elisefilotas.ca
-  favicon: images/logo-ef.png
+  favicon: images/logos/logo-ef.png
   page-navigation: false
   navbar:
     background: "#222222"   # noir du bandeau
